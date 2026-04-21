@@ -44,7 +44,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <ehcache3.version>3.10.8</ehcache3.version>
         <spring.version>6.2.17</spring.version>
-        <spring.security.version>6.5.9</spring.security.version>
+        <spring.security.version>6.5.10</spring.security.version>
         <spring-ldap-core.version>3.3.6</spring-ldap-core.version>
         <spring.boot.version>3.5.13</spring.boot.version>
         <jackson.version>2.21.2</jackson.version>
@@ -59,9 +59,9 @@
         <gpg.plugin.version>3.1.0</gpg.plugin.version>
         <broadleaf-presentation.version>2.0.2-GA</broadleaf-presentation.version>
         <hsqldb.database.starter.version>3.0.3-GA</hsqldb.database.starter.version>
-        <hsqldb.version>2.7.4</hsqldb.version>
+        <hsqldb.version>2.7.5</hsqldb.version>
         <closure.compiler.version>v20240317</closure.compiler.version>
-        <hibernate.version>5.6.15.Final</hibernate.version>
+        <hibernate.version>6.2.38.Final</hibernate.version>
         <jakarta.version>6.0.0</jakarta.version>
         <jakarta-xml.version>4.0.0</jakarta-xml.version>
         <jakarta-annotation.version>2.1.1</jakarta-annotation.version>
@@ -699,23 +699,6 @@
                 <artifactId>commons-cli</artifactId>
                 <version>1.5.0</version>
                 <scope>runtime</scope>
-            </dependency>
-            <dependency>
-                <groupId>commons-fileupload</groupId>
-                <artifactId>commons-fileupload</artifactId>
-                <version>1.6.0</version>
-                <type>jar</type>
-                <scope>compile</scope>
-                <exclusions>
-                    <exclusion>
-                        <groupId>commons-io</groupId>
-                        <artifactId>commons-io</artifactId>
-                    </exclusion>
-                    <exclusion>
-                        <groupId>javax.servlet</groupId>
-                        <artifactId>servlet-api</artifactId>
-                    </exclusion>
-                </exclusions>
             </dependency>
             <!-- CMYK JPEG processing -->
             <dependency>
